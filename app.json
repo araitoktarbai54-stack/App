@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.lavisquaxx.App"
     },
     "web": {
       "output": "server",
@@ -29,10 +30,17 @@
         "expo-splash-screen",
         {
           "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "dark": {
+            "image": "./assets/images/IMG_8432.png",
+            "backgroundColor": "#000000"
+          },
+          "imageWidth": "1000"
         }
-      ]
+      ],
+      "expo-sqlite",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,

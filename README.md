@@ -54,3 +54,16 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## Supabase setup
+
+The app reads `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` from `.env.local`.
+Use only a Supabase publishable key in the mobile app; never put a `service_role` key in an `EXPO_PUBLIC_` variable.
+
+To create the private health-profile table, run [`supabase/schema.sql`](./supabase/schema.sql) in the Supabase SQL Editor.
+Row-level security limits each account to its own profile. The app saves questionnaire data only after sign-in;
+without an account, answers stay in memory and are cleared when the app is closed.
+
+This is a prototype, not a certification of legal or healthcare compliance. Before production use, review local
+privacy and data-residency requirements, publish an appropriate privacy policy, and replace the default
+AsyncStorage session-token storage with platform secure storage where required.
